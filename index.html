@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFAEB">
+  <meta name="description" content="A frame of photos and ordinary happy moments from 2026.">
+  <title>Framed Little Joys — The Highlights of 2026</title>
+  <link rel="icon" type="image/png" href="assets/framed-little-joys-mark.png?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Edu+NSW+ACT+Foundation:wght@400..700&family=Quintessential&family=Vina+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <section class="opening" id="opening" aria-labelledby="opening-title">
+    <button class="opening-note" id="open-board" type="button" aria-label="Open my frame">
+      <span class="note-topline">A NOTE TO 2026</span>
+      <span class="note-title" id="opening-title">Dear,<br>2026</span>
+      <span class="note-subtitle">The Joys that made my year.</span>
+      <span class="open-button">Open my frame <span aria-hidden="true">↗</span></span>
+      <span class="cover-star" aria-label="A twinkling star">✦</span>
+      <span class="note-fold" aria-hidden="true"></span>
+    </button>
+  </section>
+
+  <div class="site-shell" id="site-shell" hidden>
+    <header class="topbar">
+      <a class="brand" href="#board-section" aria-label="Framed Little Joys — home">
+        <img class="brand-mark" src="assets/framed-little-joys-mark.png" alt="">
+        <span>Framed Little Joys</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <!-- Main memory-board section. -->
+        <a href="#board-section">Frame</a>
+        <!-- Browse the photos together in one place. -->
+        <a href="#gallery">Gallery</a>
+        <!-- A short note about the project. -->
+        <a href="#about">About</a> 
+      </nav>
+    </header>
+
+    <main class="site-content">
+      <section class="board-section" id="board-section" aria-labelledby="board-title">
+        <div class="section-heading board-heading">
+          <div>
+            <p class="eyebrow">2026</p>
+            <h1 id="board-title">The highlights of 2026</h1>
+          </div>
+          <p class="section-subtitle">Happiness lives in ordinary moments.</p>
+        </div>
+
+        <!-- I first tried sorting the memories into categories, then kept them together so the board feels like one year. -->
+        <!-- Each data-item matches a key in the memories object in script.js; for example, "plate" opens memories.plate. -->
+        <div class="memory-board" id="memory-board">
+          
+          <button class="memory-page" type="button" data-item="friends" aria-label="Open: The first night of 2026">
+            <span>The first night<br>of 2026</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="family" aria-label="Open: One more dinner at home">
+            <span>One more dinner<br>at home</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="plate" aria-label="Open: A plate from Jingdezhen">
+            <span>A plate from<br>Jingdezhen</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="cake" aria-label="Open: My first matcha-yuzu Basque cheesecake">
+            <span>My first matcha-yuzu<br>Basque cheesecake</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="work" aria-label="Open: A work meeting, and two lovely coworkers">
+            <span>A work meeting, and<br>two lovely coworkers</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="hong-kong" aria-label="Open: The Hong Kong egg tart">
+            <span>The Hong Kong<br>egg tart</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="birthday" aria-label="Open: A birthday full of little surprises">
+            <span>A birthday full of<br>little surprises</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="skiing" aria-label="Open: The day I learned to ski">
+            <span>The day I learned<br>to ski</span>
+          </button>
+
+          <button class="memory-page" type="button" data-item="changsha" aria-label="Open: Back home in Changsha">
+            <span>Back home in<br>Changsha</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        
+        <div class="section-heading gallery-heading">
+          <div>
+            <h2 id="gallery-title">Gallery</h2>
+          </div>
+
+          <div class="gallery-controls" aria-label="Gallery controls">
+            <button class="gallery-arrow" id="gallery-previous" type="button" aria-label="Scroll photos left">←</button>
+            <button class="gallery-arrow" id="gallery-next" type="button" aria-label="Scroll photos right">→</button>
+          </div>
+
+        </div>
+
+        <div class="gallery-viewport" id="gallery-viewport" aria-label="Photo gallery. Swipe or use the arrows to browse.">
+          <div class="gallery-track" id="gallery-track"></div>
+        </div>
+
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2 id="about-title">Why I keep taking photos</h2>
+        <details class="letter-details">
+          <summary><span>Read a little note</span><span class="letter-toggle-icon" aria-hidden="true">＋</span></summary>
+
+          <!-- The note opens in this paper-style panel. -->
+          <div class="letter-paper">
+            <div class="letter-copy"> 
+              <p>The lovely people around me and the food I love made up so many little happy moments this year. Looking back 
+                at these photos reminds me that happiness lives in everyday moments, and that those moments are worth recording.</p>
+              <p>My phone is almost always with me. Sometimes I use its camera. 
+                Sometimes I bring a disposable camera. Either way, a camera helps me frame a moment before it passes. 
+                This project reminds me to keep noticing and recording those small bits of happiness.</p>
+              <p class="letter-signoff">— Arion H</p>
+            </div>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="footer-name">Arion(Jiachen) Huang</p>
+        <p>CCT360 · Expressive Interfaces · Project 3</p>
+      </div>
+      <p class="footer-project">Framed Little Joys: The Highlights of 2026</p>
+      <details class="credits">
+        <summary>Sources &amp; credits</summary>
+        <ul>
+          <li>Photographs: personal collection by Jiachen Huang, 2026.</li>
+          <li>Typeface: <a href="https://fonts.google.com/specimen/Quintessential">Quintessential</a> by Astigmatic, Google Fonts.</li>
+          <li>Other typefaces: <a href="https://fonts.google.com/specimen/Vina+Sans">Vina Sans</a>, <a href="https://fonts.google.com/specimen/Corinthia">Corinthia</a>, and <a href="https://fonts.google.com/specimen/Edu+NSW+ACT+Foundation">Edu NSW ACT Foundation</a>, Google Fonts.</li>
+          <li>Letter-paper reference: <a href="https://www.tatterandtag.com/printables/writing-paper/plain/">Tatter &amp; Tag, Plain Lined Paper</a>. The website letter is styled with CSS.</li>
+          <li>Camera mark: created with image-generation help to follow my hand-drawn visual direction.</li>
+        </ul>
+      </details>
+    </footer>
+  </div>
+
+  <!-- I use one dialog for all the notes; JavaScript fills it with the selected memory's photo and writing. -->
+  <div class="memory-dialog" id="memory-dialog" hidden>
+    <section class="memory-card" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close memory">
+        <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+          <path d="M6 6 18 18M18 6 6 18"></path>
+        </svg>
+      </button>
+      <div class="dialog-art" id="dialog-art" aria-label="Photos in this memory">
+        <div class="photo-stage" id="photo-stage">
+          <img id="memory-photo" alt="" title="Double-click to zoom" draggable="false">
+          <div class="photo-controls" id="photo-controls" hidden>
+            <button class="photo-arrow" id="previous-photo" type="button" aria-label="Previous photo">‹</button>
+            <span class="photo-count" id="photo-count" aria-live="polite"></span>
+            <button class="photo-arrow" id="next-photo" type="button" aria-label="Next photo">›</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="dialog-content" id="dialog-content">
+        <p class="eyebrow" id="dialog-kicker">WHAT HAPPENED</p>
+        <h2 id="dialog-title">A memory</h2>
+        <p class="dialog-story" id="dialog-story"></p>
+        <button class="turn-note" id="turn-note" type="button" aria-pressed="false">Flip to how it felt</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
