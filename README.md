@@ -24,8 +24,11 @@ Click **Open my frame** to see the memory board. Pick a note to open its photos 
 - `script.js` connects each note to its story and photos, and handles the interactions.
 - `assets/` contains the photos and camera mark.
 
-The JavaScript uses the parts we've been learning in class: selecting page elements, keeping the memories in one object, listening for clicks and keys, and changing CSS classes to show each state.
+Each board note uses a data-item key to select a memory from one shared object. The dialog and gallery reuse the same photo data, while buttons, arrow keys and swipes share one photo-navigation function.
 
-## A note on making it
+## Credits and assistance
 
-I came in with the concept, page layout, visual direction, and a rough HTML/CSS/JS framework, then refined it as I worked through the interactions. The colors, photos, memory writing, and hand-drawn camera style are mine. Codex helped with some implementation and debugging, and image generation helped make the camera mark in that style. Fonts, photo credits, and the letter-paper reference are listed under **Sources & credits** at the bottom of the site.
+- Concept, layout, visual direction, photo selection and memory writing: Jiachen Huang.
+- Developed with support from Codex for coding, review and debugging.
+- Camera mark: created with image-generation support following my visual direction.
+- Fonts and visual references are listed under **Sources & credits** on the website.
