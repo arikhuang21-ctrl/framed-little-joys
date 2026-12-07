@@ -15,6 +15,7 @@
 </head>
 
 <body>
+  <!-- OPENING: the "Dear, 2026" note shown before the board opens. -->
   <section class="opening" id="opening" aria-labelledby="opening-title">
     <button class="opening-note" id="open-board" type="button" aria-label="Open my frame">
       <span class="note-topline">A NOTE TO 2026</span>
@@ -27,6 +28,7 @@
   </section>
 
   <div class="site-shell" id="site-shell" hidden>
+    <!-- HEADER: camera logo and links to Frame, Gallery and About. -->
     <header class="topbar">
       <a class="brand" href="#board-section" aria-label="Framed Little Joys — home">
         <img class="brand-mark" src="assets/framed-little-joys-mark.png" alt="">
@@ -43,6 +45,7 @@
     </header>
 
     <main class="site-content">
+      <!-- MEMORY BOARD: the 2026 heading and nine clickable memory notes. -->
       <section class="board-section" id="board-section" aria-labelledby="board-title">
         <div class="section-heading board-heading">
           <div>
@@ -94,6 +97,7 @@
         </div>
       </section>
 
+      <!-- GALLERY: the horizontal photo strip below the board. -->
       <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
         
         <div class="section-heading gallery-heading">
@@ -109,11 +113,13 @@
         </div>
 
         <div class="gallery-viewport" id="gallery-viewport" aria-label="Photo gallery. Swipe or use the arrows to browse.">
+          <!-- JavaScript fills this strip with photos from the memories object. -->
           <div class="gallery-track" id="gallery-track"></div>
         </div>
 
       </section>
 
+      <!-- ABOUT: "Why I keep taking photos", with a letter that opens on click. -->
       <section class="about-section" id="about" aria-labelledby="about-title">
         <p class="eyebrow">ABOUT THIS PROJECT</p>
         <h2 id="about-title">Why I keep taking photos</h2>
@@ -135,6 +141,7 @@
       </section>
     </main>
 
+    <!-- FOOTER: name, course details and the expandable sources and credits. -->
     <footer class="site-footer">
       <div>
         <p class="footer-name">Arion(Jiachen) Huang</p>
@@ -154,7 +161,7 @@
     </footer>
   </div>
 
-  <!-- I use one dialog for all the notes; JavaScript fills it with the selected memory's photo and writing. -->
+  <!-- MEMORY DIALOG: one shared overlay; JavaScript inserts the selected memory's photos and writing. -->
   <div class="memory-dialog" id="memory-dialog" hidden>
     <section class="memory-card" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
       <button class="dialog-close" id="dialog-close" type="button" aria-label="Close memory">
@@ -162,6 +169,7 @@
           <path d="M6 6 18 18M18 6 6 18"></path>
         </svg>
       </button>
+      <!-- Photo area: the image, photo arrows and counter. -->
       <div class="dialog-art" id="dialog-art" aria-label="Photos in this memory">
         <div class="photo-stage" id="photo-stage">
           <img id="memory-photo" alt="" title="Double-click to zoom" draggable="false">
@@ -173,6 +181,7 @@
         </div>
       </div>
       
+      <!-- Story area: title, writing and the "Flip to how it felt" button. -->
       <div class="dialog-content" id="dialog-content">
         <p class="eyebrow" id="dialog-kicker">WHAT HAPPENED</p>
         <h2 id="dialog-title">A memory</h2>
